@@ -1,15 +1,90 @@
-```markdown
-- 🔭 I’m currently building **REVS (Research Enrollment and Verification System)** — a biometric-enabled platform for participant enrollment, visit verification, audit trails, and study management for clinical research.
+# Hi there 👋, I'm Thomas Obuya
 
-- 🌱 I'm currently deepening my skills in **Clinical Trial Statistical Programming**, **CDISC standards**, **SAS**, and regulatory-compliant data workflows while continuing to develop full-stack applications with **Django, React, React Native, and PostgreSQL**.
+### Data Officer | Full-Stack Developer | Aspiring Clinical Trial Statistical Programmer
 
-- 👯 I enjoy contributing to and collaborating on projects related to **Health Informatics, Clinical Research Systems, Statistical Programming, Python, R, and Full-Stack Development**.
+I enjoy building software and data solutions that improve research workflows, automate processes, and support evidence-based decision-making.
 
-- 💬 Ask me about **Django, React, R, Stata, SQL, PostgreSQL, Data Management, Biometric Systems, Clinical Research Data, and Statistical Analysis**.
+---
 
-- 🏥 I currently work as a **Data Officer at KEMRI-CCR PHRD**, where I support research data management, reporting, and the development of tools that improve operational efficiency.
+## 🚀 What I'm Working On
 
-- 📫 Reach me at **thomasobuya95@gmail.com** for collaborations, freelance opportunities, research projects, or simply to connect.
+* 🔭 Building **REVS (Research Enrollment and Verification System)** — a biometric-enabled platform for participant enrollment, visit verification, audit trails, and study management in clinical research.
+* 🌱 Currently learning **Clinical Trial Statistical Programming**, **CDISC Standards**, **SAS**, and regulatory-compliant clinical data workflows.
+* 💻 Developing modern applications using **Django**, **React**, **React Native**, and **PostgreSQL**.
+* 📊 Performing statistical analyses and data management using **R**, **Python**, and **SQL**.
 
-- ⚡ Fun fact: I enjoy building software that sits at the intersection of **research, data science, and healthcare**, turning manual workflows into secure and efficient digital systems.
+---
+
+## 👨🏽‍💼 About Me
+
+* 🏥 Data Officer at **KEMRI-CCR PHRD**
+* 💡 Passionate about **Health Informatics**, **Clinical Research Systems**, and **Data Science**
+* 🤝 Open to collaborations in:
+
+  * Clinical Research Technologies
+  * Statistical Programming
+  * Django Applications
+  * Open Source Projects
+  * Research Data Platforms
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+```text
+Python • R • SQL • JavaScript • TypeScript
 ```
+
+### Backend
+
+```text
+Django • Django REST Framework • PostgreSQL
+```
+
+### Frontend
+
+```text
+React • Redux Toolkit • React Query • Tailwind CSS • Bootstrap
+```
+
+### Data & Analytics
+
+```text
+R • Python • Power BI • SAS (Learning)
+```
+
+### Tools
+
+```text
+Git • GitHub • Linux • Docker • DVC
+```
+
+---
+
+## 💬 Ask Me About
+
+* Django Development
+* React Applications
+* PostgreSQL
+* Data Management
+* Clinical Research Data
+* Statistical Analysis
+* R Programming
+* Python Programming
+* Research Informatics
+
+---
+
+## 📫 Connect With Me
+
+📧 **[thomasobuya95@gmail.com](mailto:thomasobuya95@gmail.com)**
+
+🌐 Portfolio: **https://tobuya.github.io/personal_portfolio/**
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy building software that bridges the gap between **healthcare, research, and technology**, transforming manual processes into secure, efficient, and scalable digital systems.

@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Thomas Obuya
 
-### Data Officer | Full-Stack Developer | Aspiring Clinical Trial Statistical Programmer
+### Full-Stack Development | Data Science | Machine Learning
 
 I enjoy building software and data solutions that improve research workflows, automate processes, and support evidence-based decision-making.
 

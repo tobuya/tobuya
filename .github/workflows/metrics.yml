@@ -31,16 +31,11 @@ jobs:
 
           config_timezone: Africa/Nairobi
 
-          # Most Used Programming Languages
+          # Most Used Programming Languages only
           plugin_languages: yes
           plugin_languages_limit: 10
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
           plugin_languages_indepth: no
 
-          # Contribution Calendar
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-
-          # Display order
-          config_order: languages, isocalendar
+          config_order: languages

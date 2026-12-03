@@ -91,7 +91,7 @@ I build data-driven applications, intelligent systems, and analytical solutions 
 
 <p align="center">
   <picture>
-    <img src="./github-metrics.svg" alt="GitHub Statistics including Programming Languages and Contribution Activity" width="100%">
+    <img src="./github-metrics.svg" alt="Most Used Programming Languages across GitHub repositories" width="90%">
   </picture>
 </p>
 
